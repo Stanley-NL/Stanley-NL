@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 ### Cytometry in R - Starter Questions
-- Location: Baltimore, Maryland, USA
-- My Favorite Fluorophore/Metal-Isotope: Spark Blue 550
-- Previous COding Experience: Repeatedly Calling IT
-- What I Hope to Get From This Course: A faster way to match FlowSOM clusters to their likely cell type.
+- Location: Rotterdam, The Netherlands
+- My Favorite Fluorophore/Metal-Isotope: eGFP 
+- Previous Coding Experience: None
+- What I Hope to Get From This Course: A basic intro into R Studio/Positron and ways to analyze my FACS data easier and present them in a better way.
